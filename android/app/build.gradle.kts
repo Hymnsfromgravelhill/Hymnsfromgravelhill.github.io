@@ -12,12 +12,12 @@ val releaseNumber: Int = Properties().apply {
 
 android {
     namespace = "ca.fromgravelhill.hymns"
-    compileSdk = 34
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "ca.fromgravelhill.hymns"
         minSdk = 26
-        targetSdk = 34
+        targetSdk = 36
         versionCode = releaseNumber
         versionName = "0." + releaseNumber.toString().padStart(2, '0')
     }

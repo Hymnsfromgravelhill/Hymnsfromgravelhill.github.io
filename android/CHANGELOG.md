@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.08
+- Ready for Google Play: targets Android 16 (API 36), builds a signed Play bundle (.aab) next to the .apk, and keeps the page clear of the system bars on Android 15+.
+
 ## 0.07
 - Book shelf shows the number of hymns in each book (instead of "Tap to open").
 - Battery: page timers and drawing pause whenever the app is hidden, search waits for a pause in typing, and keep-screen-on now applies only while a hymn is open.

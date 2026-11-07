@@ -13,6 +13,8 @@ import android.webkit.WebView
 import android.webkit.WebViewClient
 import androidx.activity.OnBackPressedCallback
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
 import androidx.webkit.WebViewAssetLoader
 
 /**
@@ -34,6 +36,12 @@ class MainActivity : AppCompatActivity() {
 
         web = WebView(this)
         setContentView(web)
+        // Android 15+ (targetSdk 35+) draws apps edge to edge; keep the page clear of the status bar, navigation bar and keyboard.
+        ViewCompat.setOnApplyWindowInsetsListener(web) { view, insets ->
+            val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.ime())
+            view.setPadding(bars.left, bars.top, bars.right, bars.bottom)
+            WindowInsetsCompat.CONSUMED
+        }
         web.setBackgroundColor(getColor(R.color.app_background))
 
         with(web.settings) {
