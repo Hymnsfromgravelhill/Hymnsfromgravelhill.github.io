@@ -5,12 +5,14 @@ import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
+import android.view.ViewGroup
 import android.view.WindowManager
 import android.webkit.JavascriptInterface
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
 import android.webkit.WebView
 import android.webkit.WebViewClient
+import android.widget.FrameLayout
 import androidx.activity.OnBackPressedCallback
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -35,13 +37,21 @@ class MainActivity : AppCompatActivity() {
             .build()
 
         web = WebView(this)
-        setContentView(web)
-        // Android 15+ (targetSdk 35+) draws apps edge to edge; keep the page clear of the status bar, navigation bar and keyboard.
-        ViewCompat.setOnApplyWindowInsetsListener(web) { view, insets ->
-            val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.ime())
+        // A WebView ignores its own padding, so the system-bar spacing goes on a container around it.
+        val root = FrameLayout(this)
+        root.setBackgroundColor(getColor(R.color.app_background))
+        root.addView(web, FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT))
+        setContentView(root)
+        // Android 15+ (targetSdk 35+) draws apps edge to edge; keep the page clear of the status bar / camera cutout,
+        // the navigation bar (3-button or gesture) and the keyboard.
+        ViewCompat.setOnApplyWindowInsetsListener(root) { view, insets ->
+            val bars = insets.getInsets(
+                WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout() or WindowInsetsCompat.Type.ime()
+            )
             view.setPadding(bars.left, bars.top, bars.right, bars.bottom)
             WindowInsetsCompat.CONSUMED
         }
+        ViewCompat.requestApplyInsets(root)
         web.setBackgroundColor(getColor(R.color.app_background))
 
         with(web.settings) {

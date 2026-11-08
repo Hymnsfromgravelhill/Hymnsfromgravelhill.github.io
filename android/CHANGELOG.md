@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.09
+- Fixed the search bar sitting under the status bar / camera and the bottom tabs sitting under the 3-button navigation bar on Android 15+.
+
 ## 0.08
 - Ready for Google Play: targets Android 16 (API 36), builds a signed Play bundle (.aab) next to the .apk, and keeps the page clear of the system bars on Android 15+.
 
