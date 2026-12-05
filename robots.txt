@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hymns.fromgravelhill.ca/sitemap.xml

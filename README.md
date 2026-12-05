@@ -16,7 +16,7 @@ This repository is a **static website** (no backend) designed for **GitHub Pages
 - Hymn book repository for the From Gravel Hill Bible app (see `bible-repo/`), built from the same files
 
 ## Privacy
-See [privacy.html](privacy.html): no accounts, no tracking, nothing collected.
+See [privacy.html](privacy.html): no accounts and nothing personal collected. The Android app has no analytics; the website uses Google Analytics 4 (`assets/js/analytics.js`, property hymns.fromgravelhill.ca) to count visits.
 
 ## One set of hymn files, three places
 Every hymn book lives once, in `hymnals/*.txt`, and is listed in `config.json`. From there it reaches:

@@ -3,18 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; style-src 'self' 'unsafe-inline'; script-src 'self' https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#233E5B" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 
   <title>Hymns from Gravel Hill</title>
+  <meta name="description" content="Search and read hymns from the Believers Hymn Book, Choice Hymns, Seed Sowers and other hymn books. Light and dark mode, favorites, copy and print.">
+  <link rel="canonical" href="https://hymns.fromgravelhill.ca/">
 
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="icon" type="image/png" href="assets/img/icon.png">
   <link rel="manifest" href="manifest.webmanifest">
   <script src="assets/js/theme-init.js"></script>
+<script src="/assets/js/analytics.js" defer></script>
 </head>
 <body>
   <header class="topbar" role="banner">
@@ -79,7 +82,7 @@
     </section>
   </main>
 
-  <footer class="site-credit">Built and maintained by <a href="https://fromgravelhill.ca/" rel="noopener">From Gravel Hill Enterprises</a></footer>
+  <footer class="site-credit">Built and maintained by <a href="https://fromgravelhill.ca/" rel="noopener">From Gravel Hill Enterprises</a> · <a href="privacy.html">Privacy</a></footer>
 
   <script type="module" src="assets/js/app.js"></script>
 </body>
