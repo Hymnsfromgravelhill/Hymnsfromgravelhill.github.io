@@ -129,7 +129,7 @@ jobs:
           echo "AAB_FILE=HymnsFromGravelHill-${APP_VERSION}.aab" >> "$GITHUB_ENV"
           echo "AAB upload-key fingerprint (must match the key registered with Google Play):"
           keytool -printcert -jarfile "HymnsFromGravelHill-${APP_VERSION}.aab" | grep -E "SHA256" || true
-          echo "File: HymnsFromGravelHill-${APP_VERSION}.aab (upload this to Google Play)" >> "$GITHUB_STEP_SUMMARY"
+          echo "File: HymnsFromGravelHill-${APP_VERSION}.aab (goes in the private draft release play-v${APP_VERSION})" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Warn when no Google Play bundle was built
         if: env.REAL_KEY != 'true'
@@ -142,19 +142,39 @@ jobs:
           apksigner=$(ls "$ANDROID_HOME"/build-tools/*/apksigner 2>/dev/null | sort -V | tail -1)
           [ -n "$apksigner" ] && "$apksigner" verify --print-certs "$APK_FILE" | grep -E "Signer #1 certificate SHA-256" || true
 
+      # Only the APK goes in the run's downloadable files: anyone who can see this repository can download those.
       - uses: actions/upload-artifact@v4
         with:
           name: HymnsFromGravelHill-${{ env.APP_VERSION }}
-          path: |
-            ${{ env.APK_FILE }}
-            ${{ env.AAB_FILE }}
+          path: ${{ env.APK_FILE }}
 
+      # Public release: the APK only.
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: app-v${{ env.APP_VERSION }}
           name: Hymns app ${{ env.APP_VERSION }}
           body_path: release-notes.md
-          files: |
-            ${{ env.APK_FILE }}
-            ${{ env.AAB_FILE }}
+          files: ${{ env.APK_FILE }}
+
+      # The Google Play bundle goes in a DRAFT release: a draft is visible only to people with
+      # write access to this repository, so the bundle stays private. Download it there, upload it
+      # in the Play Console, then delete the draft. Never click Publish on it.
+      - name: Put the Google Play bundle in a private draft release
+        if: env.AAB_FILE != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="play-v${APP_VERSION}"
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "::notice title=Google Play::$tag already exists and was left unchanged."
+          else
+            gh release create "$tag" "$AAB_FILE" \
+              --repo "$GITHUB_REPOSITORY" \
+              --draft \
+              --target "$GITHUB_SHA" \
+              --title "Google Play bundle ${APP_VERSION} (private)" \
+              --notes "Private file for the Play Console. Upload it there, then delete this draft. Never click Publish on it."
+            echo "::notice title=Google Play::The app bundle is in a private draft release named $tag."
+          fi
+          echo "Google Play bundle: private draft release **play-v${APP_VERSION}** (Releases page, shown only to you)" >> "$GITHUB_STEP_SUMMARY"

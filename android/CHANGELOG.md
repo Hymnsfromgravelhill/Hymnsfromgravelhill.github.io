@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.0.11
+- The Google Play app bundle (.aab) is no longer attached to the public release. It is kept in a private draft release (play-v0.0.11) for uploading to the Play Console.
+
 ## 0.0.10
 - Seven new hymn books: Himnario Cristiano, Himnario Cristiano (Nueva Edición), Himnos del Evangelio, Himnos del Evangelio: Coros and Himnario Mensajes del Amor de Dios (Spanish), and Zion Songs and Zion Choruses (Tamil). With thanks to PopGTN for the hymn book files.
 - New hymn book: Christmas Hymns (11 carols from the O'Leary Gospel Hall Christmas hymn sing).
