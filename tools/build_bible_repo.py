@@ -264,18 +264,28 @@ def build(check_only=False):
         book["takedownContact"] = info.get("takedownContact", repo["takedownContact"])
         doc = {"format": "hymnal", "schemaVersion": 1, "book": book, "hymns": hymns}
         raw = json.dumps(doc, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
-        # mtime=0 keeps the gzip bytes (and so the checksum) the same from one build to the next.
-        data = gzip.compress(raw, compresslevel=9, mtime=0)
-        if len(data) > MAX_BYTES:
-            errors.append(f"{b['source']}: {len(data)} bytes is over 20 MB")
-
         name = f"{b['id']}.json.gz"
         path = OUT_DIR / "hymnals" / name
-        changed = not path.exists() or path.read_bytes() != data
-        if changed:
+
+        # Different Python / zlib versions (Windows, GitHub, ...) can compress the same text into
+        # different bytes. So a book counts as changed only when its hymn content changed, and an
+        # unchanged book keeps its existing .gz file (and so its checksum in index.json).
+        existing = path.read_bytes() if path.exists() else None
+        try:
+            same = existing is not None and gzip.decompress(existing) == raw
+        except OSError:
+            same = False
+        changed = not same
+        if same:
+            data = existing
+        else:
+            # mtime=0 leaves the build date out of the file.
+            data = gzip.compress(raw, compresslevel=9, mtime=0)
             stale.append(name)
             if not check_only:
                 path.write_bytes(data)
+        if len(data) > MAX_BYTES:
+            errors.append(f"{b['source']}: {len(data)} bytes is over 20 MB")
         written.add(name)
 
         prev = old_index.get(b["id"], {})

@@ -21,10 +21,10 @@
       "hymnCount": 465,
       "copyrightNotice": "Used by permission of John Ritchie Ltd / Ritchie Christian Media.",
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/bhb.json.gz",
-      "sizeBytes": 147254,
-      "sha256": "d24594a4ec844dedf09e57207737c92876a1c7725c3daa337febc9cf51b89c4a",
+      "sizeBytes": 147415,
+      "sha256": "1d57af4c609424d8c026b37f7f1413f197c1535997ec8cb598b721e91198e2cd",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "nbhb",
@@ -36,10 +36,10 @@
       "hymnCount": 700,
       "copyrightNotice": "Used by permission of John Ritchie Ltd / Ritchie Christian Media.",
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/nbhb.json.gz",
-      "sizeBytes": 232071,
-      "sha256": "b13dc8a662ed97c3f1d9552f7d8d9c39a0bcc5645af715cc1de321d51bfc9089",
+      "sizeBytes": 232308,
+      "sha256": "008881fd72bbf3b5e0c398e85f5346b4baaf95f52bcee5452dad8a77c8a56717",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "ghb-2001",
@@ -50,10 +50,10 @@
       "hymnCount": 407,
       "copyrightNotice": "The Gospel Hymn Book © 2014 Western Gospel Publishing Foundation. Used with permission.",
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/ghb-2001.json.gz",
-      "sizeBytes": 123782,
-      "sha256": "629fe9663255dcc2ddf28fcf8c1fb8206ef8cbab410c0adf422d1749634294c6",
+      "sizeBytes": 123858,
+      "sha256": "cb5ea669421337cf534d3b4da50532a2ded812887230dc3299a52399564eade9",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "ghb-1989",
@@ -64,10 +64,10 @@
       "hymnCount": 256,
       "copyrightNotice": "The Gospel Hymn Book © 1994 Western Gospel Publishing Foundation. Used with permission.",
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/ghb-1989.json.gz",
-      "sizeBytes": 72365,
-      "sha256": "0bd61951003909cd884e4dcdc9e124aebb1f4ccca43c0109b012e714d254dfc1",
+      "sizeBytes": 72433,
+      "sha256": "7585cd07dfffe41ec601e296cd552326ba5acb8a6273e5b0cf376230aa05d74b",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "ukghb-1996",
@@ -78,10 +78,10 @@
       "hymnCount": 795,
       "copyrightNotice": "© Penfold Book and Bible House Ltd, 1996. Used with permission.",
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/ukghb-1996.json.gz",
-      "sizeBytes": 261756,
-      "sha256": "4fc72e1c826876052850a40ea42d2994c7dc0c00b4aed7b03f7a528baa9bbe54",
+      "sizeBytes": 261946,
+      "sha256": "16ea75e76f4c8bb959f310d17ef710275eb642842600c704c31aac88a2a1f7a8",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "ukghb-1897",
@@ -92,10 +92,10 @@
       "hymnCount": 712,
       "copyrightNotice": "Published by The Northern Publishing Office U.K. Ltd. in 1897.",
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/ukghb-1897.json.gz",
-      "sizeBytes": 222371,
-      "sha256": "0658dfd12cb4d350c59628dd9938debe4a0dc1b3dd013c27c8c73177bb2194a8",
+      "sizeBytes": 222583,
+      "sha256": "b54a9b8ca5d4c000fc6aa3a4ce6ae4641ca06918efcee42fa5e1a2cd09a29254",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "gospel-hymns",
@@ -106,10 +106,10 @@
       "hymnCount": 291,
       "copyrightNotice": "Copyright © 2000 Cleaveland, Inc. Used with permission.",
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/gospel-hymns.json.gz",
-      "sizeBytes": 99630,
-      "sha256": "9248d5d940b24cc20839c926eb85c5e52e05d3b662424d19870e9429b9599265",
+      "sizeBytes": 99732,
+      "sha256": "3652b7ef84f37ff841e86d91eea06f0fe91ea3fc79221a8e7649c3e7d7cbc5ae",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "old-gospel",
@@ -118,10 +118,10 @@
       "hymnCount": 58,
       "copyrightNotice": "Created by Christians in Black River Falls, WI for use in care centers.",
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/old-gospel.json.gz",
-      "sizeBytes": 15170,
-      "sha256": "ac5e4581f1d1736df90e474e283784bcb6e8edc99b60433f7b242fc72d34165a",
+      "sizeBytes": 15209,
+      "sha256": "ae60cb2aaf977b39050e21f12786fee957c5eaf814325f9d42281b8d6080424c",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "choice-hymns",
@@ -131,10 +131,10 @@
       "hymnCount": 545,
       "copyrightNotice": "Copyright ECS Ministries. Used with permission.",
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/choice-hymns.json.gz",
-      "sizeBytes": 149938,
-      "sha256": "b5123bbf4d111002011fc9faa4cd690614b33dc1416de2c121e058319875a276",
+      "sizeBytes": 150147,
+      "sha256": "ef857c187a72071acfe46f8aa01e99f632446d7e8bfa41fcab08e65b3618bb53",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "favorite-hymns",
@@ -144,10 +144,10 @@
       "hymnCount": 374,
       "copyrightNotice": "Hymnal by GospelRiver.com.",
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/favorite-hymns.json.gz",
-      "sizeBytes": 113178,
-      "sha256": "142c5f372e7cc72449364563a79cd290fed7f93870ab456abba8dc12b988f2fc",
+      "sizeBytes": 113278,
+      "sha256": "3023ecb35d5d5763218b5be5ac759bd0701754a9abd5b5448408398ef05fc283",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "childrens",
@@ -158,10 +158,10 @@
       "hymnCount": 170,
       "copyrightNotice": "The Children's Hymn Book © 1987 Western Gospel Publishing Foundation. Used with permission.",
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/childrens.json.gz",
-      "sizeBytes": 27831,
-      "sha256": "577ba5c057ab535763f98bd99b7f44860e6e3d1e0bdadc0487411c23d5dd6e4f",
+      "sizeBytes": 27881,
+      "sha256": "50cafa390cf85f3fb342e8cfc2b911087212e6c30b19863b510eae23515f64d2",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "ss2",
@@ -171,10 +171,10 @@
       "hymnCount": 170,
       "copyrightNotice": "Created for use at Bible camps.",
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/ss2.json.gz",
-      "sizeBytes": 55703,
-      "sha256": "16643703ccacb1abbe70a47a379760306658418e2f504c7eee50bc1d5f07f2f2",
+      "sizeBytes": 55783,
+      "sha256": "a453e13556022912f63192cb0de6f6e396d41faaa9ff2a603cd14b2a1286ae87",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "sacred-songs-solos",
@@ -185,10 +185,10 @@
       "hymnCount": 1200,
       "copyrightNotice": "Public domain. Compiled under the direction of Ira D. Sankey.",
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/sacred-songs-solos.json.gz",
-      "sizeBytes": 330504,
-      "sha256": "a1c07b8f2aaf5b9fc00081b4ddc367c49bcf4c7b5c6202f566042ab4c18b4b8d",
+      "sizeBytes": 330971,
+      "sha256": "401a7eb84a58a3f128e74f8713e3f9650ea364544d72651838e0669cc713cfb6",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "ssfss",
@@ -196,10 +196,10 @@
       "language": "en",
       "hymnCount": 214,
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/ssfss.json.gz",
-      "sizeBytes": 54144,
-      "sha256": "f64969ea7d6155821f54fbd3c16f8a486c495e38654adcf12a79047ab9d2b89e",
+      "sizeBytes": 54212,
+      "sha256": "31161371ca848e6c15ec063f18b4321957569422bf42babf25576ba8ad2aa62c",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "songs-praise-thanksgiving",
@@ -207,10 +207,10 @@
       "language": "en",
       "hymnCount": 340,
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/songs-praise-thanksgiving.json.gz",
-      "sizeBytes": 82501,
-      "sha256": "414f96c375c6d73095d7bcc8f8995e5555a048a183b5ab1b5914a7bcb3501a27",
+      "sizeBytes": 82628,
+      "sha256": "91697e666493d22394256470a6bc17965ed95de9e8a4f568d11ee6edeb442cd4",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "christian-teen-camp-pei",
@@ -218,10 +218,10 @@
       "language": "en",
       "hymnCount": 105,
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/christian-teen-camp-pei.json.gz",
-      "sizeBytes": 21448,
-      "sha256": "f306ad7d9e0ddea46971438cca513da1a7702c560712b20b2aa80533138ff7a8",
+      "sizeBytes": 21494,
+      "sha256": "20aa3e756cf9f18af475b02456471552b7033b2755cec9bb59cea32018a00809",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "songs-of-salvation-revised",
@@ -229,10 +229,10 @@
       "language": "en",
       "hymnCount": 86,
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/songs-of-salvation-revised.json.gz",
-      "sizeBytes": 19090,
-      "sha256": "77c9006529c22a7f345bfe532da90fe2a3f8b7df61f1011485cc7bfb10d1d026",
+      "sizeBytes": 19003,
+      "sha256": "736bba2e2f6dcfdf7992bf302e45688ef310b80b3fcefecdd1aa3dff36eab686",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-04"
     },
     {
       "id": "sing-your-way-home",
@@ -243,10 +243,23 @@
       "hymnCount": 143,
       "copyrightNotice": "© Strathroy Seniors Hymnbook Committee 1978. Hymns with their own copyright notice are marked ©. Hymns only: the book's calls to worship, prayers, readings and benedictions are not included.",
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/sing-your-way-home.json.gz",
-      "sizeBytes": 34031,
-      "sha256": "2cfc0106e9b0e67ffd47cd7bc0e5820df37da3e71ec10ec8ed61eea76c411216",
+      "sizeBytes": 34076,
+      "sha256": "7c4e3a51409f3b8f6589b61b85ae6888689fa4d425da7f6078398fc8e4a020f7",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "christmas-hymns",
+      "title": "Christmas Hymns",
+      "language": "en",
+      "rightsStatus": "public_domain",
+      "hymnCount": 11,
+      "copyrightNotice": "Public domain carols, as sung at O'Leary Gospel Hall.",
+      "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/christmas-hymns.json.gz",
+      "sizeBytes": 3340,
+      "sha256": "ef047b6e3e605d372594738b1c01463160926fdfd4253dcea1e9ca7e1906638b",
+      "schemaVersion": 1,
+      "updatedAt": "2026-12-04"
     },
     {
       "id": "himnario-cristiano",
@@ -254,10 +267,10 @@
       "language": "es",
       "hymnCount": 382,
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/himnario-cristiano.json.gz",
-      "sizeBytes": 95533,
-      "sha256": "1c3c98773fac258f757182c9a6c0acc3b59b0d5466732fe09c2472b412e1d4eb",
+      "sizeBytes": 95527,
+      "sha256": "04686fd10a4e9193931435fc77102364e3879e42e33b97906f36974b7e1154c0",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "himnario-cristiano-nueva",
@@ -265,10 +278,10 @@
       "language": "es",
       "hymnCount": 414,
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/himnario-cristiano-nueva.json.gz",
-      "sizeBytes": 97949,
-      "sha256": "b3d1c9d7fc60be14e33b233bed6416cd372d13d5c1b823725a71cc1b2eadc41f",
+      "sizeBytes": 97958,
+      "sha256": "1af28020d0a480b7ab3cd963ed62667f716fd183a6950812ba307cfc923967de",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "himnos-del-evangelio",
@@ -276,10 +289,10 @@
       "language": "es",
       "hymnCount": 585,
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/himnos-del-evangelio.json.gz",
-      "sizeBytes": 140672,
-      "sha256": "d7a7b959b8cf2da96372bac7cf3f38a5fd78b8fb1888add66493543bdc731923",
+      "sizeBytes": 140749,
+      "sha256": "db7925be34e1b54c320ea04d244c04a27ec3f5558b625b54fc6f12b77ffc4079",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "himnos-del-evangelio-coros",
@@ -287,10 +300,10 @@
       "language": "es",
       "hymnCount": 67,
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/himnos-del-evangelio-coros.json.gz",
-      "sizeBytes": 5613,
-      "sha256": "a4505ab20682345ddd79326c7aed6f50c6cc376491c8a4ea2003ab1fe9decaea",
+      "sizeBytes": 5616,
+      "sha256": "db263dd686873710fa14d07eb3767921fc3171301b6ac4e64bed836dd470a5ae",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "hmad",
@@ -299,10 +312,10 @@
       "hymnCount": 798,
       "copyrightNotice": "Some translations © Messages of God's Love Multilingual, used with permission, as noted on those hymns.",
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/hmad.json.gz",
-      "sizeBytes": 220819,
-      "sha256": "f8331ec86328acd61509c0af62572c4b508f1e12e7c3f0aee3d543cb9ab88248",
+      "sizeBytes": 220857,
+      "sha256": "c32d881f42f60c1172587dd1b7b01a8417a1a5d6582c4f3a1c0e757ccd91fc62",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "zion-songs",
@@ -310,10 +323,10 @@
       "language": "ta",
       "hymnCount": 913,
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/zion-songs.json.gz",
-      "sizeBytes": 311745,
-      "sha256": "0dac88868f0bced296622f39f91eaa9b64f36fb524cbda350662639be4da11fd",
+      "sizeBytes": 311738,
+      "sha256": "b4040eeec8fc0d114d11933aa804ba442f5ddd309f989eebf330fe8251b1f796",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "zion-choruses",
@@ -321,10 +334,10 @@
       "language": "ta",
       "hymnCount": 184,
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/zion-choruses.json.gz",
-      "sizeBytes": 18248,
-      "sha256": "21a9a8e72f8864fa29368091677838808a7fa96729084fc19e8decf6b3dbf55c",
+      "sizeBytes": 18261,
+      "sha256": "411259bb1307db12fd79f9c6b88a2cc8c590bdeaf18caf80e60955023168d27d",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-02"
     }
   ],
   "withdrawn": [],

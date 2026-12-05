@@ -110,6 +110,12 @@
       "language": "en"
     },
     {
+      "name": "Christmas Hymns",
+      "path": "hymnals/Christmas_Hymns.txt",
+      "type": "txt",
+      "language": "en"
+    },
+    {
       "name": "Himnario Cristiano",
       "path": "hymnals/Himnario_Cristiano.txt",
       "type": "txt",

@@ -29,6 +29,7 @@
     {"source": "Christian_Teen_Camp_PEI.txt", "id": "christian-teen-camp-pei", "shortTitle": "CTC"},
     {"source": "Songs_of_Salvation_Revised.txt", "id": "songs-of-salvation-revised", "shortTitle": "SOS"},
     {"source": "Sing_Your_Way_Home.txt", "id": "sing-your-way-home", "shortTitle": "SYWH", "publisher": "Strathroy Seniors Hymnbook Committee", "publisherUrl": "https://www.sywh.ca/", "year": 1978, "edition": "Large print, fourteenth printing (2019)", "copyright": "© Strathroy Seniors Hymnbook Committee 1978. Hymns with their own copyright notice are marked ©. Hymns only: the book's calls to worship, prayers, readings and benedictions are not included."},
+    {"source": "Christmas_Hymns.txt", "id": "christmas-hymns", "shortTitle": "XMAS", "rightsStatus": "public_domain", "copyright": "Public domain carols, as sung at O'Leary Gospel Hall."},
     {"source": "Himnario_Cristiano.txt", "id": "himnario-cristiano", "shortTitle": "HC", "language": "es"},
     {"source": "Himnario_Cristiano_Nueva.txt", "id": "himnario-cristiano-nueva", "shortTitle": "HCN", "language": "es"},
     {"source": "Himnos_del_Evangelio.txt", "id": "himnos-del-evangelio", "shortTitle": "HE", "language": "es"},
