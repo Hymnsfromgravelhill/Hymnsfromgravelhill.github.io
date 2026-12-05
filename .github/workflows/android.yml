@@ -97,7 +97,7 @@ jobs:
       - name: Read app version
         run: |
           n=$(grep '^releaseNumber=' android/version.properties | cut -d= -f2 | tr -d '\r ')
-          v=$(printf '0.%02d' "$n")
+          v="0.0.$n"
           echo "APP_VERSION=$v" >> "$GITHUB_ENV"
           awk -v v="$v" '/^## /{p=($2==v)} p' android/CHANGELOG.md > release-notes.md
           [ -s release-notes.md ] || echo "Hymns app $v" > release-notes.md

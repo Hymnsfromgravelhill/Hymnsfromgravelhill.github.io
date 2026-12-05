@@ -5,7 +5,7 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 
-// Version comes from android/version.properties: releaseNumber 1 -> 0.01, 2 -> 0.02, ...
+// Version comes from android/version.properties: releaseNumber N -> 0.0.N (10 -> 0.0.10, 11 -> 0.0.11, ...)
 val releaseNumber: Int = Properties().apply {
     rootProject.file("version.properties").inputStream().use { load(it) }
 }.getProperty("releaseNumber").trim().toInt()
@@ -19,7 +19,7 @@ android {
         minSdk = 26
         targetSdk = 36
         versionCode = releaseNumber
-        versionName = "0." + releaseNumber.toString().padStart(2, '0')
+        versionName = "0.0.$releaseNumber"
     }
 
     // Signing: real key from environment (CI secrets) when present, otherwise the debug key so local builds still install.

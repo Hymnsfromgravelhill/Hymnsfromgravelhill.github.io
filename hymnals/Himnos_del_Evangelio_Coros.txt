@@ -1,0 +1,951 @@
+--title
+Himnos del Evangelio: Coros
+--additionalInfo
+<p><b>Himnos del Evangelio – Coros</b></p><p>Spanish choruses (Español). The reference above each chorus is the Bible chapter and verse it is based on.</p><p>Imported from <a href="https://github.com/PopGTN/Hymnbooks-repo">PopGTN&#39;s hymn book collection</a>, with thanks.</p>
+--firstLineIsTitle
+false
+--useTopText
+true
+--useBottomText
+true
+--useMeter
+true
+--lyrics
+
+1
+A los cansados convida Jesús
+Ref. 11.28
+
+
+
+A los cansados convida Jesús:
+«A mí venid, a mí venid».
+Los trabajados, venid a Jesús,
+Él os hará descansar.
+
+
+2
+A mí venid los trabajados
+Ref. 11.28
+
+
+
+A mí venid los trabajados
+y todos los cargados,
+y os haré descansar,
+y os haré descansar.
+
+
+3
+Abre mis ojos, Señor.
+Ref. 119.18
+
+
+
+Abre mis ojos, Señor.
+Abre mis ojos, Señor,
+y yo en tu Ley maravillas veré,
+si me enseñas, Señor.
+
+
+4
+Bienaventurado es el pecador
+Ref. 32.1
+
+
+
+Bienaventurado es el pecador
+a quien Dios perdona toda iniquidad.
+Bienaventurado es aquel pecador
+a quien Dios no cuenta su maldad.
+
+
+5
+Buscad, pecadores, buscad al Señor
+Ref. 55.6
+
+
+
+Buscad, pecadores, buscad al Señor;
+dejad el camino del mal y el error.
+Llamadle en tanto cercano Él está;
+es grande su amor, y os perdonará.
+
+
+6
+«Ciertamente vengo pronto
+Ref. 22.20
+
+
+
+«Ciertamente vengo pronto;
+ciertamente vengo pronto».
+«Amén, sea así; ven, Señor Jesús,
+ven, Señor Jesús».
+
+
+7
+Contad en alta voz noticias de un amor
+Ref. 61.1
+
+
+
+Contad en alta voz noticias de un amor
+que infunde confianza al hombre pecador:
+Jesús al que cayó liberta de su mal;
+le da lugar en el hogar
+de gloria celestial.
+
+
+8
+Cristo mi Salvador me guardará
+Ref. 4.18
+
+
+
+Cristo mi Salvador me guardará,
+me guardará, me guardará.
+Cristo mi Salvador me guardará,
+siempre me guardará.
+
+
+9
+Cristo puede salvar, Cristo puede salvar
+Ref. 7.25
+
+
+
+Cristo puede salvar, Cristo puede salvar
+a los que por Él se allegan a Dios,
+siendo que siempre vive,
+siendo que siempre vive
+y por los creyentes intercede con Dios.
+
+
+10
+Cuando áspera la senda sea
+Ref. 15.57
+
+
+
+Cuando áspera la senda sea,
+hemos de pensar,
+la fuerza que precisa sea
+Cristo nos dará.
+Aunque larga la pelea,
+nuestro lema será:
+«Seguid, seguid a victoria».
+
+
+11
+«Dejad a los niños que vengan a mí»
+Ref. 10.14
+
+
+
+«Dejad a los niños que vengan a mí»;
+convida Jesús cariñoso así.
+«Pues es de los tales el reino de Dios».
+Oíd, pues, oh niños, de Cristo la voz.
+
+
+12
+Dios de tal manera a este mundo amó
+Ref. 3.36
+
+
+
+Dios de tal manera a este mundo amó,
+que a su Hijo, Cristo, se lo entregó,
+para que cualquiera, confiado en Él,
+vida eterna tenga en vez de perdición.
+
+
+13
+«El buen Pastor Yo soy»
+Ref. 10.11
+
+
+
+«El buen Pastor Yo soy»,
+Cristo así declara.
+«Por las ovejas doy
+por su salvación mi vida».
+
+
+14
+El camino al cielo es Cristo Jesús.
+Ref. 4.12
+
+
+
+El camino al cielo es Cristo Jesús.
+Él es la verdad y del mundo es la luz.
+No hay otro nombre que nos valdrá;
+sólo Jesucristo nos salvará.
+
+
+15
+El Hijo de Dios, el Hijo de Dios
+Ref. 2.20
+
+
+
+El Hijo de Dios, el Hijo de Dios
+me amó aun a mí,
+y se entregó, sí, se entregó
+aun a sí mismo por mí.
+
+
+16
+«El pan de vida soy», dice el Señor.
+Ref. 6.48
+
+
+
+«El pan de vida soy», dice el Señor.
+Ven alma hambrienta,
+ahora, al Salvador.
+«Hambre jamás tendrá
+quien viene a mí.
+«Sed nunca más tendrá
+quien cree en mí».
+
+
+17
+En la cruz Jesús sufrió
+Ref. 1.14
+
+
+
+En la cruz Jesús sufrió,
+su preciosa vida dio.
+Por la sangre que vertió
+Él ya me ha salvado.
+
+
+18
+«En verdad, en verdad»
+Ref. 6.47
+
+
+
+«En verdad, en verdad»,
+Cristo nos declara,
+«todo aquel que cree en mí
+tiene vida eterna».
+
+
+19
+«En verdad, en verdad
+Ref. 6.37
+
+
+
+«En verdad, en verdad,
+(confianza infunde)
+fuera no le echaré
+al que a mí acude».
+
+
+20
+Es Cristo el mejor amigo.
+Ref. 10.28
+
+
+
+Es Cristo el mejor amigo.
+Es Cristo el mejor amigo.
+Pues Él no nos dejará;
+siempre nos protegerá.
+Es Jesús el mejor amigo.
+
+
+21
+no hay ningún Salvador.
+Ref. 2.5
+
+
+
+Excepto Jesucristo
+no hay ningún Salvador.
+Excepto Jesucristo
+no hay ningún Salvador.
+Recuerdo el bello día
+con santa alegría
+en que aprendí que Cristo
+era mi Salvador.
+
+
+22
+Fue el amor, divino amor
+Ref. 63.7
+
+
+
+Fue el amor, divino amor
+del Redentor por mí,
+lo que movió a mi Salvador
+la muerte acá a sufrir.
+
+
+23
+¡Gloria, gloria, aleluya!
+Ref. 6.11
+
+
+
+¡Gloria, gloria, aleluya!
+¡Gloria a Ti, Señor Jesús!
+Mis pecados son lavados
+por la sangre de tu cruz.
+
+
+24
+Gracias, gracias a Dios rindo
+Ref. 15.57
+
+
+
+Gracias, gracias a Dios rindo
+quien victoria da;
+Cristo siempre del pecado
+nos libertará.
+
+
+25
+Hay perdón por la sangre de Jesús
+Ref. 13.38
+
+
+
+Hay perdón por la sangre de Jesús;
+hay perdón por su muerte en la cruz.
+Proclamad que hay perdón,
+para todos hay perdón,
+los que acuden al Señor Jesús.
+
+
+26
+He aquí Jesús a tu puerta está
+Ref. 3.20
+
+
+
+He aquí Jesús a tu puerta está,
+a la puerta de tu corazón.
+No le dejes ir sin tu puerta abrir,
+si deseas la salvación.
+Pues abre, abre,
+deja al Salvador entrar.
+Y por siempre jamás feliz serás,
+si dejares a Cristo entrar.
+
+
+27
+He aquí, que a la puerta estoy.
+Ref. 3.20
+
+
+
+He aquí, que a la puerta estoy.
+He aquí, que a la puerta estoy.
+Llamo siempre, llamo siempre,
+y al que abriere entraré Yo hoy.
+
+
+28
+Hoy, ayer y por los siglos
+Ref. 1.9
+
+
+
+Hoy, ayer y por los siglos
+Cristo es siempre fiel;
+cambios hay, mas Cristo siempre
+permanece fiel.
+Gloria, pues, a Él;
+gloria, pues, a Él.
+Cambios hay, mas Cristo siempre
+permanece fiel.
+
+
+29
+Jesús no vino a condenar
+Ref. 3.17
+
+
+
+Jesús no vino a condenar
+al pobre pecador,
+mas vino para rescatar
+a todos en su amor.
+Y al proclamar que Él salva,
+al proclamar que Él salva,
+al proclamar que Él salva ya,
+decimos la verdad.
+
+
+30
+«Nunca te abandonaré», dice el Salvador.
+Ref. 31.6
+
+
+
+«Nunca te abandonaré», dice el Salvador.
+«Ni jamás te dejaré»; fiel es el Señor.
+¡Qué contentos seguiremos nuestro viaje!
+Sí, contentos en el Salvador.
+
+
+31
+Poderoso es nuestro Dios
+Ref. 3.17
+
+
+
+Poderoso es nuestro Dios,
+poderoso es nuestro Dios.
+Puede salvar, puede guardar;
+poderoso es nuestro Dios.
+
+
+32
+Por nosotros, pecadores
+Ref. 5.8
+
+
+
+Por nosotros, pecadores,
+Cristo se entregó,
+y así Dios encarece
+su amor.
+
+
+33
+¡Qué maravilla que Cristo
+Ref. 9.15
+
+
+
+¡Qué maravilla que Cristo
+viniera del cielo!
+¡Qué maravilla que Cristo
+muriera por mí!
+
+
+34
+Sí, Cristo te puede salvar
+Ref. 7.50
+
+
+
+Sí, Cristo te puede salvar,
+sí, Cristo te puede salvar.
+Ven a Él sin tardar, y perdón te dará;
+su paz en tu alma pondrá.
+
+
+35
+Todos nosotros, dice Dios
+Ref. 53.6
+
+
+
+Todos nosotros, dice Dios,
+nos descarriamos. Cada cual
+por su camino se apartó,
+cual las ovejas del corral.
+Pero en Jesús, Jehová cargó
+de todos la iniquidad.
+
+
+36
+Vendrá ... sí, Jesús no tardará.
+Ref. 10.37
+
+
+
+Vendrá ... sí, Jesús no tardará.
+Vendrá... sí, Jesús no tardará.
+Vendrá, vendrá,
+Jesús no tardará.
+
+
+37
+Vino el Salvador
+Ref. 19.10
+
+
+
+Vino el Salvador
+(tal su empeño ha sido)
+a buscar y a salvar
+lo que se había perdido.
+
+
+38
+Yo sé a quien he creído, y cierto estoy
+Ref. 1.12
+
+
+
+Yo sé a quien he creído, y cierto estoy
+que Él es poderoso para guardar
+lo que con Él he depositado
+hasta aquel día cuando el Señor volverá.
+
+
+39
+Yo soy el camino, Yo soy la verdad.
+Ref. 14.6
+
+
+
+Yo soy el camino, Yo soy la verdad.
+La vida asimismo soy Yo,
+y nadie jamás a mi Padre vendrá
+sino solamente por mí.
+
+
+40
+«Yo soy la puerta», dice el Salvador.
+Ref. 10.9
+
+
+
+«Yo soy la puerta», dice el Salvador.
+«Todo aquel que por mí entrare
+salvo por su fe será».
+
+
+41
+«Yo la luz del mundo soy»
+Ref. 8.12
+
+
+
+«Yo la luz del mundo soy»,
+Cristo dice así.
+«Quien me sigue, en las tinieblas
+no andará».
+
+
+42
+Dice el Señor: «Acércate a mí.
+Ref. 1.18
+
+
+
+Dice el Señor: «Acércate a mí.
+Rojas tus culpas cual carmesí,
+como la lana blancas serán,
+y cual grana tu iniquidad,
+como la nieve blanca será».
+
+
+43
+Dios mis culpas borró
+Ref. 44.22
+
+
+
+Dios mis culpas borró,
+contento y alegre estoy.
+Dios mis culpas borró;
+al leerlo en la Biblia voy:
+Isaías cuarenta y cuatro
+verso veintidós.
+Mis culpas borró, sí, mi alma salvó.
+¡Load a Dios!
+
+
+44
+Cristo viene otra vez
+Ref. 14.1
+
+
+
+Cristo viene otra vez,
+sí, viene otra vez por mí.
+Cristo viene otra vez;
+la Biblia me dice así:
+el catorce de San Juan
+versos uno a tres.
+Del cielo vendrá
+su Iglesia a llevar,
+y a mí también.
+
+
+45
+Padre benigno que en el cielo estás
+Ref. 6.11
+
+
+
+Padre benigno que en el cielo estás,
+gracias hoy te damos
+por el pan que das.
+Gracias te damos, Padre celestial,
+por el pan del cielo,
+pan que es eternal.
+
+
+46
+Si nuestros pecados
+Ref. 1.9
+
+
+
+Si nuestros pecados
+a Dios confesamos,
+Él es fiel y justo
+y nos perdonará.
+
+
+47
+Toda la armadura del Señor tomad
+Ref. 6.10
+
+
+
+Toda la armadura del Señor tomad
+para poder vencer:
+cota de justicia y cinto de verdad
+tome cada fiel.
+Y del evangelio vuestros pies calzad
+y escudo de la fe;
+espada y yelmo de salud tomad.
+¡Valientes sed!
+
+
+48
+Loemos a Dios por su bondad
+Ref. 1.12
+
+
+
+Loemos a Dios por su bondad,
+el amigo inmutable, fuerte y fiel.
+Su poder a su amor es igual;
+sin medida ni fin por siempre, amén.
+Primero y postrero es el Señor,
+cuyo Espíritu, salvos, nos guiará.
+El pasado nos causa loor,
+y el futuro nos llama a confiar.
+
+
+49
+Nunca me olvidaré de Ti
+Ref. 11.24
+
+
+
+Nunca me olvidaré de Ti,
+de tu agonía en Getsemaní,
+ni del Calvario, do por mí
+sufriste, oh Salvador.
+
+
+50
+Yo soy la senda —dijo el Señor
+Ref. 6.48
+
+
+
+Yo soy la senda —dijo el Señor—
+la vida y la verdad;
+y al descarriado pecador
+soy puerta y buen pastor.
+Al alma hambrienta pan Yo soy,
+y al mundo tenebroso, luz;
+y todo aquel que cree en mí
+obtiene salvación.
+
+
+51
+Gran ejemplo fue Daniel
+Ref. 2.19
+
+
+
+Gran ejemplo fue Daniel,
+preso en Babilonia.
+Joven firme, fuerte y fiel,
+¡qué bonita historia!
+No comió, ni bebió,
+lo que el rey mandaba;
+nunca se contaminó,
+sólo en Dios confiaba.
+
+Una noche el rey soñó;
+vio una gran imagen.
+A los magos él pidió
+que le ayudasen.
+Fue Daniel quien contó
+lo que Dios decía;
+en metales descifró
+grandes profecías.
+
+
+52
+La B-I-B-L-I-A
+Ref. 3.15
+
+
+
+La B-I-B-L-I-A
+es el libro de mi Dios.
+En ella sólo confío yo.
+La B-I-B-L-I-A.
+En la Santa Biblia vi
+que yo iba a perdición.
+Es la fe en Cristo que vale, sí,
+para dar la salvación.
+
+
+53
+Sólo un jovencito
+
+
+
+
+Sólo un jovencito
+contra el gran Goliat;
+sólo un jovencito
+que puede en Dios confiar.
+Sólo un jovencito,
+su nombre es David;
+con honda y piedrecita
+lo va a combatir.
+
+Cinco las piedrecitas son,
+pero una bastará;
+pues en la honda una va,
+y la honda gira ya.
+Sí gira, gira alrededor,
+con gran velocidad.
+Ya por el aire disparó,
+y el gigante muerto está.
+
+
+54
+Martillo es la Biblia
+Ref. 4.12
+
+
+
+Martillo es la Biblia,
+que quiebra el corazón;
+cual luz en el camino,
+y un faro en la alta mar;
+espada de dos filos,
+y espejo mi mal a ver.
+El libro de los libros
+es la Biblia para mí.
+
+
+55
+Una sola puerta hay
+Ref. 10.9
+
+
+
+Una sola puerta hay,
+mas son sus lados dos:
+adentro y afuera.
+¿En cuál lado estás?
+Una sola puerta hay,
+mas son sus lados dos.
+Yo estoy adentro;
+¿y tú dónde estás?
+
+
+56
+Perder los bienes es mucho
+Ref. 16.26
+
+
+
+Perder los bienes es mucho,
+perder la salud es aún más.
+Perder el alma es pérdida tal
+que no se recobra jamás.
+Perder el alma es pérdida tal
+que no se recobra jamás.
+
+
+57
+Un niño muy pequeño
+Ref. 18.3
+
+
+
+Un niño muy pequeño,
+aun de siete o seis,
+podrá entrar en los cielos,
+Jesús la puerta es.
+Pues cuando el niño cree
+en Cristo, el Salvador;
+la salvación recibe
+de nuestro Dios de amor.
+
+
+58
+Cristo te ama y quiere salvarte
+Ref. 10.27
+
+
+
+Cristo te ama y quiere salvarte,
+sólo confía en Él.
+La vida eterna promete brindarte,
+sólo confía en Él.
+Dejando su gloria, su Padre, su hogar,
+Él vino a este mundo
+y murió en tu lugar.
+Y ahora mismo te espera,
+y puede salvarte,
+sólo confía en Él.
+
+
+59
+Cual océano inmenso
+Ref. 8.39
+
+
+
+Cual océano inmenso,
+alto cual cielo azul,
+hondo cual profundo mar,
+de Cristo es el amor.
+Aunque soy tan indigno,
+nunca me abandonará.
+Cristo me dice que su amor
+me alcanza doquiera esté.
+
+
+60
+«Hijo de David, ten piedad de mí»
+Ref. 10.47
+
+
+
+«Hijo de David, ten piedad de mí»,
+Bartimeo así dijo al Señor.
+Cristo en su bondad vista al ciego dio,
+y luego a Jesús quiso seguir.
+Vengan los que entenebrecidos
+van cautivos del pecado atroz.
+Cristo puede contra el enemigo,
+y nos libra con poder de Dios.
+
+
+61
+Sólo Jesucristo salva
+Ref. 2.5
+
+
+
+Sólo Jesucristo salva,
+Cristo salva al pecador.
+No hay otro Salvador;
+no hay otro Mediador,
+sólo Jesucristo salva
+al pecador.
+
+
+62
+Dios, grande es tu amor
+Ref. 4.2
+
+
+
+Dios, grande es tu amor,
+tu gran amor por mí;
+admirable amor que durará sin fin.
+Es divino y santo,
+amplio es cual la mar;
+alto más que los cielos
+es tu amor por mí.
+
+
+63
+Cristo ama a los pequeños
+Ref. 11.18
+
+
+
+Cristo ama a los pequeños,
+todos los pequeños por doquier:
+de cualquier color de piel;
+sea de padre malo o fiel.
+Cristo ama a los pequeños por doquier.
+Cristo salva a los pequeños,
+todos los que pongan fe en Él.
+De cualquier color de piel,
+no importa esto a Él;
+Cristo salva a los pequeños por doquier.
+
+
+64
+Hay una fuente que limpia al pecador
+Ref. 13.1
+
+
+
+Hay una fuente que limpia al pecador;
+hay un poder que cambia al malhechor:
+cargas quitadas, gozo y paz tener;
+en la sangre de Jesús
+sólo se halla tal poder.
+
+
+65
+La Biblia es cual la roca firme
+Ref. 119.89
+
+
+
+La Biblia es cual la roca firme
+mientras ruge la tempestad;
+es del vivo Dios la verdad eterna,
+y por siempre se mantendrá.
+La Biblia es cual la roca firme,
+es palabra fiel e inconmovible.
+Es la base que mi fe necesita,
+y la creeré.
+
+
+66
+Puerta Yo soy, puerta Yo soy.
+Ref. 10.9
+
+
+
+Puerta Yo soy, puerta Yo soy.
+Si por mí entrare el pecador,
+salvo será, salvo será;
+salvo será.
+Puerta Él es, puerta Él es.
+Miles adentro entrado han.
+Hay más lugar, hay más lugar,
+ven sin tardar.
+
+
+67
+Cristo dice: «Ven hoy a mí».
+Ref. 6.33
+
+
+
+Cristo dice: «Ven hoy a mí».
+Cristo dice: «Ven hoy a mí».
+Cristo dice: «Ven hoy a mí,
+descanso te daré».
+
+«No te maravilles que digo a ti:
+no te maravilles que digo a ti:
+no te maravilles que digo a ti:
+tendrás que renacer».
+

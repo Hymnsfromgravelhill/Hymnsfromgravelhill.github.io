@@ -1,0 +1,30 @@
+name: Check Bible app hymn repository
+
+# The Bible app checks each book's size and checksum against bible-repo/index.json.
+# This fails the run if a hymn file was changed without rebuilding bible-repo/,
+# so a stale index never reaches the app. Fix: run  python tools/build_bible_repo.py  and commit.
+
+on:
+  push:
+    paths:
+      - 'hymnals/**'
+      - 'config.json'
+      - 'bible-repo/**'
+      - 'tools/build_bible_repo.py'
+      - '.github/workflows/bible-repo.yml'
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: bible-repo/ matches the hymn files
+        run: python tools/build_bible_repo.py --check

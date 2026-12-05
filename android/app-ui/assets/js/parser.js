@@ -86,9 +86,10 @@ export function parseBook(text, fallbackName) {
   const chunks = []; let cur = null;
   for (let i = 0; i < lines.length; i++) {
     const t = lines[i].trim();
-    if (/^\d+$/.test(t) && (i === 0 || lines[i - 1].trim() === '') && +t >= 0 && +t <= 2000) {
+    // A hymn number is a line of digits, optionally with one capital letter for an inserted hymn ("94A").
+    if (/^\d+[A-Z]?$/.test(t) && (i === 0 || lines[i - 1].trim() === '') && parseInt(t, 10) <= 2000) {
       if (cur) chunks.push(cur);
-      cur = { number: String(parseInt(t, 10)), lines: [lines[i]] };
+      cur = { number: String(parseInt(t, 10)) + t.replace(/^\d+/, ''), lines: [lines[i]] };
     } else if (cur) cur.lines.push(lines[i]);
   }
   if (cur) chunks.push(cur);
@@ -113,9 +114,9 @@ export function parseBook(text, fallbackName) {
   const ordered = [], seen = new Set(), order = indexOrder(sec.index);
   if (order.length) {
     for (const n of order) { const h = byNumber.get(n); if (h && !seen.has(n)) { seen.add(n); ordered.push(h); } }
-    const rest = [...byNumber.values()].filter((h) => !seen.has(h.number)).sort((a, b) => +a.number - +b.number);
+    const rest = [...byNumber.values()].filter((h) => !seen.has(h.number)).sort((a, b) => parseInt(a.number, 10) - parseInt(b.number, 10));
     ordered.push(...rest);
-  } else ordered.push(...[...byNumber.values()].sort((a, b) => +a.number - +b.number));
+  } else ordered.push(...[...byNumber.values()].sort((a, b) => parseInt(a.number, 10) - parseInt(b.number, 10)));
   const ci = ordered.findIndex((h) => h.number === '0');
   if (ci > 0) ordered.unshift(...ordered.splice(ci, 1));
   ordered.forEach((h, i) => { h._order = i; });

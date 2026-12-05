@@ -45,7 +45,7 @@ let cur = null;           // current book
 let curHymn = null;
 let query = '';
 let sort = ['book', 'number', 'alpha'].includes(store.get('sort', 'number')) ? store.get('sort', 'number') : 'number';
-const norm = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const norm = (t) => String(t).replace(/\u035C/g, ' ').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^\p{L}\p{N}\p{M}]+/gu, ' ').trim();
 let favOnly = false;
 let shown = PAGE;
 let results = [];
@@ -254,8 +254,9 @@ async function route() {
   const target = slug || store.get('book', books[0].slug);
   show('listView');
   try { await selectBook(target); } catch (e) { return; }
-  if (numStr !== undefined && /^\d+$/.test(numStr)) {
-    const hy = cur.data.hymns.find((x) => x.id === String(parseInt(numStr, 10)));
+  if (numStr !== undefined && /^\d+[A-Za-z]?$/.test(numStr)) {
+    const want = String(parseInt(numStr, 10)) + numStr.replace(/^\d+/, '').toUpperCase();
+    const hy = cur.data.hymns.find((x) => x.id === want);
     if (hy) { renderDetail(cur, hy); show('detailView'); return; }
   }
   refresh(); show('listView');

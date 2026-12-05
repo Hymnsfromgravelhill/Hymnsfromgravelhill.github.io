@@ -4,7 +4,10 @@ export const escapeHTML = (s='') => s.toString()
   .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
   .replace(/"/g,'&quot;').replace(/'/g,'&#039;');
 
+// Accents are dropped so "jesus" finds "Jesús". The Spanish linking mark (a͜hacer) counts as a space.
+// Letters of other scripts (e.g. Tamil) and their vowel signs are kept.
 export const normalize = (s='') => s.toString()
+  .replace(/\u035C/g,' ')
   .normalize('NFD').replace(/[\u0300-\u036f]/g,'')
   .toLowerCase();
 

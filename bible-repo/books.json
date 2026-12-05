@@ -1,0 +1,40 @@
+{
+  "repo": {
+    "id": "fromgravelhill-hymns",
+    "name": "Hymns from Gravel Hill",
+    "description": "The hymn books from hymns.fromgravelhill.ca, for the From Gravel Hill Bible app. Built from the same files as the website and the Hymns from Gravel Hill app.",
+    "maintainer": "From Gravel Hill Enterprises",
+    "homepage": "https://hymns.fromgravelhill.ca/",
+    "takedownContact": "https://fromgravelhill.ca/",
+    "disclaimer": "Hymn books from hymns.fromgravelhill.ca, built and maintained by From Gravel Hill Enterprises (https://fromgravelhill.ca/). Copyright notices are shown with each book. Based on PopGTN's hymn book repository, with thanks."
+  },
+  "baseUrl": "https://hymns.fromgravelhill.ca/bible-repo/",
+  "withdrawn": [],
+  "books": [
+    {"source": "BHB.txt", "id": "bhb", "shortTitle": "BHB", "publisher": "John Ritchie Ltd", "publisherAddress": "40 Beansburn, Kilmarnock, Scotland", "year": 2016, "rightsStatus": "permission_granted", "copyright": "Copyright © 2016 John Ritchie Ltd. All rights reserved.", "permissionNotice": "Used by permission of John Ritchie Ltd / Ritchie Christian Media."},
+    {"source": "BHB_new.txt", "id": "nbhb", "shortTitle": "NBHB", "publisher": "John Ritchie Ltd", "publisherAddress": "40 Beansburn, Kilmarnock, Scotland", "year": 2019, "rightsStatus": "permission_granted", "copyright": "The New Believers Hymnbook © 2019 John Ritchie Ltd. All rights reserved. Other copyrighted hymns are noted with each hymn.", "permissionNotice": "Used by permission of John Ritchie Ltd / Ritchie Christian Media."},
+    {"source": "2001_GHB.txt", "id": "ghb-2001", "shortTitle": "GHB", "publisher": "Western Gospel Publishing Foundation", "publisherAddress": "7630 Berg Road, Delta, BC V4G 1G4, Canada", "year": 2014, "copyright": "The Gospel Hymn Book © 2014 Western Gospel Publishing Foundation. Used with permission."},
+    {"source": "1989_GHB.txt", "id": "ghb-1989", "shortTitle": "GHB89", "publisher": "Western Gospel Publishing Foundation", "publisherAddress": "7630 Berg Road, Delta, BC V4G 1G4, Canada", "year": 1994, "copyright": "The Gospel Hymn Book © 1994 Western Gospel Publishing Foundation. Used with permission."},
+    {"source": "UKGHB-1996.txt", "id": "ukghb-1996", "shortTitle": "UKGHB", "publisher": "Penfold Book and Bible House Ltd", "year": 1996, "copyright": "© Penfold Book and Bible House Ltd, 1996. Used with permission."},
+    {"source": "UK-gospel-hb_1897.txt", "id": "ukghb-1897", "shortTitle": "UKGHB97", "publisher": "The Northern Publishing Office U.K. Ltd.", "year": 1897, "copyright": "Published by The Northern Publishing Office U.K. Ltd. in 1897."},
+    {"source": "Gospel_Hymns.txt", "id": "gospel-hymns", "shortTitle": "GH", "publisher": "Cleaveland, Inc.", "publisherAddress": "1294 Blue Hills Ave., Bloomfield, CT 06002", "year": 2000, "copyright": "Copyright © 2000 Cleaveland, Inc. Used with permission."},
+    {"source": "Old_Gospel.txt", "id": "old-gospel", "shortTitle": "GOGH", "copyright": "Created by Christians in Black River Falls, WI for use in care centers."},
+    {"source": "choice_hymns.txt", "id": "choice-hymns", "shortTitle": "CHF", "topLineIsAuthor": true, "publisher": "ECS Ministries", "copyright": "Copyright ECS Ministries. Used with permission."},
+    {"source": "favoritehymns.txt", "id": "favorite-hymns", "shortTitle": "FH", "publisher": "GospelRiver.com", "copyright": "Hymnal by GospelRiver.com."},
+    {"source": "childrens.txt", "id": "childrens", "shortTitle": "CHB", "publisher": "Western Gospel Publishing Foundation", "publisherAddress": "7630 Berg Road, Delta, BC V4G 1G4, Canada", "year": 1987, "copyright": "The Children's Hymn Book © 1987 Western Gospel Publishing Foundation. Used with permission."},
+    {"source": "SS2.txt", "id": "ss2", "shortTitle": "SSH", "year": 2015, "copyright": "Created for use at Bible camps."},
+    {"source": "sacred_songs_solos.txt", "id": "sacred-songs-solos", "shortTitle": "SS&S", "publisher": "Evangelical Publishers", "year": 1921, "copyright": "Public domain. Compiled under the direction of Ira D. Sankey."},
+    {"source": "SSFSS.txt", "id": "ssfss", "shortTitle": "SSFSS"},
+    {"source": "Songs_of_Praise_and_Thanksgiving.txt", "id": "songs-praise-thanksgiving", "shortTitle": "SPT"},
+    {"source": "Christian_Teen_Camp_PEI.txt", "id": "christian-teen-camp-pei", "shortTitle": "CTC"},
+    {"source": "Songs_of_Salvation_Revised.txt", "id": "songs-of-salvation-revised", "shortTitle": "SOS"},
+    {"source": "Sing_Your_Way_Home.txt", "id": "sing-your-way-home", "shortTitle": "SYWH", "publisher": "Strathroy Seniors Hymnbook Committee", "publisherUrl": "https://www.sywh.ca/", "year": 1978, "edition": "Large print, fourteenth printing (2019)", "copyright": "© Strathroy Seniors Hymnbook Committee 1978. Hymns with their own copyright notice are marked ©. Hymns only: the book's calls to worship, prayers, readings and benedictions are not included."},
+    {"source": "Himnario_Cristiano.txt", "id": "himnario-cristiano", "shortTitle": "HC", "language": "es"},
+    {"source": "Himnario_Cristiano_Nueva.txt", "id": "himnario-cristiano-nueva", "shortTitle": "HCN", "language": "es"},
+    {"source": "Himnos_del_Evangelio.txt", "id": "himnos-del-evangelio", "shortTitle": "HE", "language": "es"},
+    {"source": "Himnos_del_Evangelio_Coros.txt", "id": "himnos-del-evangelio-coros", "shortTitle": "HEC", "language": "es"},
+    {"source": "HMAD.txt", "id": "hmad", "shortTitle": "HMAD", "language": "es", "copyright": "Some translations © Messages of God's Love Multilingual, used with permission, as noted on those hymns."},
+    {"source": "Zion_Songs.txt", "id": "zion-songs", "shortTitle": "ZS", "language": "ta"},
+    {"source": "Zion_Choruses.txt", "id": "zion-choruses", "shortTitle": "ZC", "language": "ta"}
+  ]
+}

@@ -1,0 +1,4 @@
+# Built hymn book files for the Bible app: keep the bytes exactly as built (the app checks their checksums).
+bible-repo/hymnals/*.json.gz binary
+bible-repo/index.json text eol=lf
+hymnals/*.txt text eol=lf

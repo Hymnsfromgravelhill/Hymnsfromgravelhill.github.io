@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.0.10
+- Seven new hymn books: Himnario Cristiano, Himnario Cristiano (Nueva Edición), Himnos del Evangelio, Himnos del Evangelio: Coros and Himnario Mensajes del Amor de Dios (Spanish), and Zion Songs and Zion Choruses (Tamil). With thanks to PopGTN for the hymn book files.
+- New hymn book: Sing Your Way Home (Large Print), 143 hymns, hymns only. Hymn 94A opens as 94A, and searching 94A finds it.
+- Search now works for Spanish and Tamil words (accents don't matter: "jesus" finds "Jesús").
+- Choice Hymns of the Faith: each hymn now shows its author; hymn 243 no longer drops its second line and hymn 349 has its proper title.
+- Version numbers now count 0.0.N (this is the 10th revision, after 0.09).
+
 ## 0.09
 - Fixed the search bar sitting under the status bar / camera and the bottom tabs sitting under the 3-button navigation bar on Android 15+.
 

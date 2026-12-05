@@ -43,17 +43,21 @@ const WEIGHTS = {
 const MAX_PREFIX_EXPANSIONS = 50;
 const MAX_TERM_HITS_FOR_SCORING = 12;
 
+// A "word" is any run of letters, digits and combining marks in any script (English, Spanish, Tamil, ...).
+const WORD_RE = /[\p{L}\p{N}\p{M}]+/gu;
+const NON_WORD_RE = /[^\p{L}\p{N}\p{M} ]+/gu;
+
 function tokenize(s){
   const nx = normalize(s);
   if (!nx) return [];
-  const toks = nx.match(/[a-z0-9]+/g) || [];
+  const toks = nx.match(WORD_RE) || [];
   return toks.filter(t => t.length > 1 && !STOPWORDS.has(t));
 }
 
 function simpleWords(s){
   // normalized letters/digits/spaces only; collapse spaces
   const nx = normalize(s);
-  return (nx.replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim());
+  return (nx.replace(NON_WORD_RE,' ').replace(/\s+/g,' ').trim());
 }
 
 function strIncludes(hay, needle){ return hay && needle ? hay.indexOf(needle) !== -1 : false; }
@@ -130,7 +134,7 @@ function expandPrefix(vocab, prefix){
 
 function getQueryTerms(rest){
   const cleaned = simpleWords(rest);
-  const raw = (cleaned.match(/[a-z0-9]+/g) || []).map(t => t.toLowerCase());
+  const raw = (cleaned.match(WORD_RE) || []).map(t => t.toLowerCase());
   // keep length>=2 terms; remove stopwords
   return raw.filter(t => t.length >= 2 && !STOPWORDS.has(t));
 }
@@ -186,7 +190,7 @@ export function search(index, rows, q){
   const rest = s.replace(phraseRe, ' ').trim();
 
   // Pure number? exact match fast-path
-  if (/^\d+$/.test(rest)){
+  if (/^\d+[a-z]?$/i.test(rest)){
     const want = rest.toLowerCase();
     const hit = docs.find(d => d.num === want);
     if (hit) return [hit.row];

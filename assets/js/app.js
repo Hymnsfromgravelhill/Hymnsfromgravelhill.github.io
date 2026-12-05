@@ -111,7 +111,17 @@ async function loadConfig(){
 
 function renderDatasetPicker(){
   const sel = $('#datasetSelect');
-  sel.innerHTML = state.datasets.map((d,i)=> html`<option value="${i}">${escapeHTML(d.name || d.path)}</option>`).join('');
+  const option = (d,i)=> html`<option value="${i}">${escapeHTML(d.name || d.path)}</option>`;
+  const langs = [...new Set(state.datasets.map(d => d.language || 'en'))];
+  if (langs.length > 1){
+    // Books in other languages are grouped under their language name.
+    const LANG_NAMES = {en: 'English', es: 'Español (Spanish)', ta: 'தமிழ் (Tamil)'};
+    sel.innerHTML = langs.map(l => html`<optgroup label="${escapeHTML(LANG_NAMES[l] || l)}">${
+      state.datasets.map((d,i)=> ((d.language || 'en') === l ? option(d,i) : '')).join('')
+    }</optgroup>`).join('');
+  } else {
+    sel.innerHTML = state.datasets.map(option).join('');
+  }
   sel.value = String(state.currentDatasetIndex);
   sel.addEventListener('change', ()=>{
     const next = parseInt(sel.value,10);
@@ -256,11 +266,12 @@ function computeOffsets(meta){
 }
 
 function isHymnNumberLine(rawLine, prevLine){
-  // Hymn numbers are digits-only lines (no meters like 10.6.10.6.).
-  // Allow hymn 0 for "cover" entries. Keep blank-line guard to avoid false positives.
+  // Hymn numbers are digits-only lines (no meters like 10.6.10.6.), optionally with one capital
+  // letter for an inserted hymn (e.g. "94A"). Allow hymn 0 for "cover" entries.
+  // Keep blank-line guard to avoid false positives.
   const t = (rawLine ?? '').toString().trim();
   if (!t) return null;
-  if (!/^\d+$/.test(t)) return null;
+  if (!/^\d+[A-Z]?$/.test(t)) return null;
 
   const n = parseInt(t, 10);
   if (!Number.isFinite(n) || n < 0 || n > 2000) return null;
