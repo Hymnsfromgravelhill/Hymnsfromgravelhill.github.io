@@ -236,17 +236,17 @@
     },
     {
       "id": "sing-your-way-home",
-      "title": "Sing Your Way Home (Large Print)",
+      "title": "Sing Your Way Home",
       "publisher": "Strathroy Seniors Hymnbook Committee",
       "language": "en",
       "year": 1978,
       "hymnCount": 143,
       "copyrightNotice": "© Strathroy Seniors Hymnbook Committee 1978. Hymns with their own copyright notice are marked ©. Hymns only: the book's calls to worship, prayers, readings and benedictions are not included.",
       "downloadUrl": "https://hymns.fromgravelhill.ca/bible-repo/hymnals/sing-your-way-home.json.gz",
-      "sizeBytes": 34076,
-      "sha256": "7c4e3a51409f3b8f6589b61b85ae6888689fa4d425da7f6078398fc8e4a020f7",
+      "sizeBytes": 34067,
+      "sha256": "0bff7995c52e5034bf5099be1cfdcf72cb0a7de9b016596960953b80ac4f0b3b",
       "schemaVersion": 1,
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-06"
     },
     {
       "id": "christmas-hymns",

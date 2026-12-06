@@ -48,3 +48,13 @@ html[data-mode="app"] .book-grid.list{grid-template-columns:1fr;gap:.5rem}
 html[data-mode="app"] .book-grid.list .book-card{flex-direction:row;align-items:center;justify-content:space-between;gap:.8rem;min-height:3.6rem;padding:.75rem 1rem;border-radius:16px}
 html[data-mode="app"] .book-grid.list .book-name{flex:1}
 html[data-mode="app"] .book-grid.list .book-count{white-space:nowrap}
+
+/* Language divider above each group of books on the shelf */
+html[data-mode="app"] .book-divider{grid-column:1/-1;display:flex;align-items:center;gap:.6rem;margin:.6rem .2rem 0;font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+html[data-mode="app"] .book-divider::after{content:"";flex:1;height:1px;background:var(--line)}
+html[data-mode="app"] .book-grid > .book-divider:first-child{margin-top:0}
+
+/* Settings: sample lyrics that follow the text size slider */
+.setting.setting-size{border-bottom:0;padding-bottom:.2rem}
+.size-preview{margin:0 0 .4rem;padding:.7rem 1rem;border-radius:14px;background:var(--surface);border:1px solid var(--line);
+  font-size:calc(1.125rem * var(--lyric-scale));line-height:1.6;overflow-wrap:anywhere}

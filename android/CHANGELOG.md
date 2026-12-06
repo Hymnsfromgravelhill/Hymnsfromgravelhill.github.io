@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.0.12
+- Settings: a sample of hymn words under the lyrics text size slider shows the size as you move it.
+- Book shelf: a divider with the language name (English, Español, தமிழ்) above each group of books.
+- "Sing Your Way Home" no longer has "(Large Print)" in its name.
+
 ## 0.0.11
 - The Google Play app bundle (.aab) is no longer attached to the public release. It is kept in a private draft release (play-v0.0.11) for uploading to the Play Console.
 

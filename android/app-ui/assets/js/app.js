@@ -92,7 +92,7 @@ async function loadConfig() {
     if (!r.ok) throw new Error(r.status);
     const c = await r.json();
     const list = (c.datasets || []).filter((d) => d && typeof d.path === 'string' && /^hymnals\/[\w.\-]+\.txt$/.test(d.path));
-    if (list.length) return list.map((d) => ({ name: String(d.name || d.path), path: d.path }));
+    if (list.length) return list.map((d) => ({ name: String(d.name || d.path), path: d.path, language: String(d.language || 'en') }));
   } catch (e) { /* fall through */ }
   return FALLBACK_BOOKS;
 }
@@ -178,7 +178,16 @@ function bookCount(b) {
 }
 function renderHome() {
   const g = $('bookGrid'); g.textContent = ''; g.classList.toggle('list', layout === 'list');
+  // A divider names the language of the books below it (only when there is more than one language).
+  const LANG_NAMES = { en: 'English', es: 'Español (Spanish)', ta: 'தமிழ் (Tamil)' };
+  const manyLangs = new Set(books.map((b) => b.language || 'en')).size > 1;
+  let lastLang = null;
   books.forEach((b, i) => {
+    const lang = b.language || 'en';
+    if (manyLangs && lang !== lastLang) {
+      const d = document.createElement('div'); d.className = 'book-divider'; d.setAttribute('role', 'heading'); d.setAttribute('aria-level', '3');
+      d.textContent = LANG_NAMES[lang] || lang; g.appendChild(d); lastLang = lang;
+    }
     const a = document.createElement('a'); a.className = 'book-card'; a.href = '#' + encodeURIComponent(b.slug);
     a.style.setProperty('--h', String((i * 47) % 360));
     const t = document.createElement('span'); t.className = 'book-name'; t.textContent = b.name;
