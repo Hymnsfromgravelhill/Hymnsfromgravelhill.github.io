@@ -518,6 +518,54 @@ function renderDetail(h){
   const pressed = isFav(h.id);
   favBtn.setAttribute('aria-pressed', pressed ? 'true' : 'false');
   favBtn.textContent = pressed ? '★' : '☆';
+
+  // Previous / next follow the book's order.
+  const i = state.rows.indexOf(h);
+  $('#prevBtn').disabled = i <= 0;
+  $('#nextBtn').disabled = i < 0 || i >= state.rows.length - 1;
+}
+
+// ---------- Hymn page: lyrics size, previous / next, copy text ----------
+const LYRIC_SCALE_MIN = 0.85, LYRIC_SCALE_MAX = 1.8;
+let lyricScale = 1;
+try { lyricScale = parseFloat(localStorage.getItem('lyricScale')) || 1; } catch { /* storage unavailable */ }
+function applyLyricScale(){
+  lyricScale = Math.min(LYRIC_SCALE_MAX, Math.max(LYRIC_SCALE_MIN, Math.round(lyricScale * 100) / 100));
+  document.documentElement.style.setProperty('--lyric-scale', String(lyricScale));
+  try { localStorage.setItem('lyricScale', String(lyricScale)); } catch { /* storage unavailable */ }
+  $('#smallerBtn').disabled = lyricScale <= LYRIC_SCALE_MIN;
+  $('#biggerBtn').disabled = lyricScale >= LYRIC_SCALE_MAX;
+}
+
+function currentHymn(){
+  const parts = router.parse();
+  if (!(parts[0]==='hymn' && parts[2])) return null;
+  const id = decodeURIComponent(parts[2]);
+  return state.rows.find(r=> r.id===id) || null;
+}
+
+function stepHymn(d){
+  const h = currentHymn();
+  if (!h) return;
+  const next = state.rows[state.rows.indexOf(h) + d];
+  if (!next) return;
+  // Replace (not push) so Back still returns to the list.
+  history.replaceState(null, '', `#/hymn/${state.currentDatasetIndex}/${encodeURIComponent(next.id)}`);
+  showDetail(next.id);
+}
+
+function hymnPlainText(h){
+  const lines = [];
+  lines.push(`${h.number}. ${h.title}`);
+  const topPlain = decodeEntities(stripTags(h._raw?.topTextHtml || '')).trim();
+  const bottomPlain = decodeEntities(stripTags(h._raw?.bottomTextHtml || '')).trim();
+  const meterPlain = (h._raw?.meterText || '').trim();
+  if (topPlain) lines.push(topPlain);
+  if (bottomPlain) lines.push(bottomPlain);
+  if (meterPlain) lines.push(meterPlain);
+  lines.push('');
+  lines.push(h.lyrics || '');
+  return lines.join('\n');
 }
 
 function showList(){
@@ -630,31 +678,32 @@ function setupUI(){
   });
 
   $('#copyBtn').addEventListener('click', async ()=>{
-    const parts = router.parse();
-    if (!(parts[0]==='hymn' && parts[2])) return;
-    const id = decodeURIComponent(parts[2]);
-    const h = state.rows.find(r=> r.id===id);
+    const h = currentHymn();
     if (!h) return;
-
-    const lines = [];
-    lines.push(`${h.number}. ${h.title}`);
-
-    const topPlain = decodeEntities(stripTags(h._raw?.topTextHtml || '')).trim();
-    const bottomPlain = decodeEntities(stripTags(h._raw?.bottomTextHtml || '')).trim();
-    const meterPlain = (h._raw?.meterText || '').trim();
-
-    if (topPlain) lines.push(topPlain);
-    if (bottomPlain) lines.push(bottomPlain);
-    if (meterPlain) lines.push(meterPlain);
-
-    lines.push('');
-    lines.push(h.lyrics || '');
-
-    const text = lines.join('\n');
-    try{ await navigator.clipboard.writeText(text); }catch{ /* ignore */ }
+    const btn = $('#copyBtn');
+    try{ await navigator.clipboard.writeText(hymnPlainText(h)); btn.textContent = 'Copied'; }
+    catch{ btn.textContent = 'Copy failed'; }
+    setTimeout(()=>{ btn.textContent = 'Copy'; }, 1500);
   });
 
+  // Share uses the device's share menu where the browser has one (phones, most tablets).
+  if (navigator.share){
+    $('#shareBtn').classList.remove('hidden');
+    $('#shareBtn').addEventListener('click', async ()=>{
+      const h = currentHymn();
+      if (!h) return;
+      try{ await navigator.share({ title: `${h.number}. ${h.title}`, text: hymnPlainText(h), url: location.href }); }
+      catch{ /* cancelled */ }
+    });
+  }
+
   $('#printBtn').addEventListener('click', ()=> window.print());
+
+  $('#prevBtn').addEventListener('click', ()=> stepHymn(-1));
+  $('#nextBtn').addEventListener('click', ()=> stepHymn(1));
+  $('#smallerBtn').addEventListener('click', ()=>{ lyricScale -= 0.1; applyLyricScale(); });
+  $('#biggerBtn').addEventListener('click', ()=>{ lyricScale += 0.1; applyLyricScale(); });
+  applyLyricScale();
 }
 
 // Keep subbar pinned correctly even if header wraps on mobile

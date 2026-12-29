@@ -39,6 +39,14 @@ MAX_HYMNS = 20000
 SECTION_NAMES = {"title", "additionalinfo", "index", "firstlineistitle", "usetoptext", "usebottomtext",
                  "usemeter", "lyrics", "tags", "categories", "audiourl", "audio"}
 CHORUS_MARKS = {"c", "chorus", "chorus:", "c."}
+# A line that names an alternate chorus rather than being sung.
+ALT_LABEL = re.compile(
+    r"(?i)^\s*(\[\*\*.*\*\*\]|alternat\w*\s+(chorus|refrain)\s*:?|chorus\s+for\s+alternate\s+tune\s*:?)\s*$")
+
+
+def clean_label(line):
+    text = re.sub(r"^[\[\*\s]+|[\]\*\s:]+$", "", line).strip()
+    return text[:1].upper() + text[1:] if text else "Alternate chorus"
 
 
 # ---------- reading the site's TXT format (same rules as assets/js/app.js) ----------
@@ -167,14 +175,57 @@ def convert_hymn(h, top_is_author=False):
         buf.append(t.replace("\n", " "))
     flush()
 
-    verses, chorus = [], []
+    # Lines such as "ALTERNATE CHORUS" or "[** McGranahan tune only **]" start an
+    # alternate chorus: split them off a chorus block into their own labelled part.
+    split = []
     for kind, lines in blocks:
-        if kind == "chorus" and not chorus:
-            chorus = lines
-        elif kind == "chorus" and lines == chorus:
-            continue                      # the same chorus printed again after a later verse
+        if kind != "chorus":
+            split.append((kind, lines, None))
+            continue
+        cur, label = [], None
+        for line in lines:
+            if ALT_LABEL.match(line):
+                if cur:
+                    split.append(("chorus" if label is None else "alt", cur, label))
+                cur, label = [], clean_label(line)
+                continue
+            cur.append(line)
+        if cur:
+            split.append(("chorus" if label is None else "alt", cur, label))
+
+    verses, after, lead, alternates = [], [], [], []
+    for kind, lines, label in split:
+        if kind == "verse":
+            verses.append(lines)
+            after.append([])
+        elif kind == "alt":
+            alternates.append((label, lines, len(verses)))
+        elif not verses:
+            lead = lead + lines                 # chorus printed before the first verse
         else:
-            verses.append(lines)          # a verse, or a chorus that differs from the first one
+            after[-1] = after[-1] + lines       # the chorus sung after this verse
+
+    sung = [c for c in [lead] + after if c]
+    distinct = []
+    for c in sung:
+        if c not in distinct:
+            distinct.append(c)
+    chorus = distinct[0] if distinct else []
+    # A chorus that changes through the song ("Die as I am" / "Left as I am" /
+    # "Come as I am") is kept with its own verse instead of being shown as a verse.
+    verse_choruses = after if len(distinct) > 1 else None
+
+    alt_parts, seen_alt = [], []
+    labels = [a[0] for a in alternates]
+    for label, lines, at in alternates:
+        if (label, lines) in seen_alt:
+            continue                            # the same alternate printed after every verse
+        seen_alt.append((label, lines))
+        varies = len({tuple(l) for (lb, l, _) in alternates if lb == label}) > 1
+        text = label or "Alternate chorus"
+        if varies and at:
+            text = f"{text} (after verse {at})"
+        alt_parts.append({"label": text, "lines": lines})
 
     if h["first_is_title"]:
         title = next((l for _, b in blocks for l in b), "")
@@ -205,6 +256,10 @@ def convert_hymn(h, top_is_author=False):
         out["notes"] = notes
     out["verses"] = verses
     out["chorus"] = chorus
+    if verse_choruses is not None:
+        out["verseChoruses"] = verse_choruses
+    if alt_parts:
+        out["alternateChoruses"] = alt_parts
     if not verses and not chorus:
         return None
     return out

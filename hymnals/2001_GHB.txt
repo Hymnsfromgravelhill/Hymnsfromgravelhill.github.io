@@ -546,7 +546,7 @@ c
 O! Jesus is a rock in a weary land,
 A weary land, a weary land;
 O! Jesus is a rock in a weary land,
-A shelter in the time storm.
+A shelter in the time of storm.
 
 A harbour of safety He offers thee,
 A shelter in the time of storm;
@@ -557,7 +557,7 @@ c
 O! Jesus is a rock in a weary land,
 A weary land, a weary land;
 O! Jesus is a rock in a weary land,
-A shelter in the time storm.
+A shelter in the time of storm.
 
 Off a rock-bound coast and fast asleep,
 Beware of the time of storm;
@@ -568,7 +568,7 @@ c
 O! Jesus is a rock in a weary land,
 A weary land, a weary land;
 O! Jesus is a rock in a weary land,
-A shelter in the time storm.
+A shelter in the time of storm.
 
 O! trifle not with this day of grace;
 He's a shelter in the time of storm,
@@ -579,7 +579,7 @@ c
 O! Jesus is a rock in a weary land,
 A weary land, a weary land;
 O! Jesus is a rock in a weary land,
-A shelter in the time storm.
+A shelter in the time of storm.
 
 
 3
@@ -649,7 +649,7 @@ c
 There's power in Jesus' blood,
 There's power in Jesus' blood,
 There's power in Jesus' cleansing blood
-That washes white us snow.
+That washes white as snow.
 
 I came to Jesus sick and vile,
 That I His grace might know:
@@ -660,7 +660,7 @@ c
 There's power in Jesus' blood,
 There's power in Jesus' blood,
 There's power in Jesus' cleansing blood
-That washes white us snow.
+That washes white as snow.
 
 He cast on me a look of love,
 Such as no words can show,
@@ -671,7 +671,7 @@ c
 There's power in Jesus' blood,
 There's power in Jesus' blood,
 There's power in Jesus' cleansing blood
-That washes white us snow.
+That washes white as snow.
 
 O, tell to every saint you meet,
 To sinners high and low:
@@ -682,7 +682,7 @@ c
 There's power in Jesus' blood,
 There's power in Jesus' blood,
 There's power in Jesus' cleansing blood
-That washes white us snow.
+That washes white as snow.
 
 
 5
@@ -7831,7 +7831,7 @@ To the Friend Who died to save thee,
 Wilt thou not be reconciled
 
 c
-O be saved, His grace free!
+O be saved, His grace is free!
 O be saved He died for thee!
 O be saved He died for thee!
 
@@ -7841,7 +7841,7 @@ Come at once! Accept His mercy:
 He is waiting - come tonight.
 
 c
-O be saved, His grace free!
+O be saved, His grace is free!
 O be saved He died for thee!
 O be saved He died for thee!
 
@@ -7851,7 +7851,7 @@ Let them sing with holy rapture,
 O'er another soul forgiven!
 
 c
-O be saved, His grace free!
+O be saved, His grace is free!
 O be saved He died for thee!
 O be saved He died for thee!
 
@@ -12400,7 +12400,7 @@ And have made it mine.
 c
 Jesus, I am resting, resting,
 In the joy of what Thou art;
-I am finding our the greatness
+I am finding out the greatness
 Of Thy loving heart.
 
 Simply trusting Thee, Lord Jesus,
@@ -12415,7 +12415,7 @@ Thine is love indeed.
 c
 Jesus, I am resting, resting,
 In the joy of what Thou art;
-I am finding our the greatness
+I am finding out the greatness
 Of Thy loving heart.
 
 Ever lift Thy face upon me
@@ -12430,7 +12430,7 @@ Fill me with Thy grace.
 c
 Jesus, I am resting, resting,
 In the joy of what Thou art;
-I am finding our the greatness
+I am finding out the greatness
 Of Thy loving heart.
 
 

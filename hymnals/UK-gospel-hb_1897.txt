@@ -150,7 +150,7 @@ And be closer drawn to Thee.
 
 c
 Draw me nearer, nearer blessed Lord,
-To the cross where Thou bast died. 
+To the cross where Thou hast died. 
 Draw me nearer, nearer. nearer blessed Lord,
 To Thy precious bleeding side.
 
@@ -1367,7 +1367,7 @@ Thou did'st give Thy Son for me
 Precious Saviour! Great Redeemer; 
 Praise, eternal praise to Thee!
 Though so long a wandering sinner, 
-Thou halt kindly welcomed me 
+Thou hast kindly welcomed me 
 -Even me.
 
 But I'm lost in joyful wondering,
@@ -1624,7 +1624,7 @@ All "The Love of Christ".
 Tune - Glory, Jesus saved me. R.S.326. 
 8-7
 
-PRECIOUS Saviour, Thou halt saved me,
+PRECIOUS Saviour, Thou hast saved me,
 Thine and only Thine I am;
 Oh, the cleansing blood has reached me,
 Glory, glory to the Lamb.
@@ -2123,7 +2123,7 @@ For man, the creature's sin.
 
 Well might I hide my blushing face 
 While His dear cross appears;
-Dissolve my heart in thankfullness,
+Dissolve my heart in thankfulness,
 And melt mine eyes to tears.
 
 But drops of grief can ne'er repay 
@@ -2459,7 +2459,7 @@ Who will all our sorrows share?
 Jesus knows our every weakness -
 Take it to the Lord in prayer.
 
-Blessed Jesus, Thou bast promised 
+Blessed Jesus, Thou hast promised 
 Thou wilt all our burdens bear;
 May we ever, Lord, be bringing 
 All to Thee in earnest prayer.
@@ -4464,7 +4464,7 @@ was numbered with the dead.
 
 O Lord, Thou now art risen, 
 Thy travail all is o'er:
-For sin Thou once bast suffered -
+For sin Thou once hast suffered -
 Thou liv'st to die no more!
 Sin, death, and hell are vanquished 
 by Thee the Church's Head,
@@ -4555,7 +4555,7 @@ Nailed to the accursed tree,
 For our guilt and folly stricken,
 All our judgment borne by Thee;
 Lord! we learn with hearts adoring, 
-Thou halt loved us unto blood; 
+Thou hast loved us unto blood; 
 Glory, glory, everlasting,
 Be to Thee, Thou Lamb of God!
 
@@ -4975,7 +4975,7 @@ Praise Him, Hallelujah! praise the Lamb.
 Thou redeem'dst our souls to God -
 By Thy blood.
 
-Thou halt made us kings and priests -
+Thou hast made us kings and priests -
 To our God.
 
 We shall ever reign with Thee -
@@ -5713,7 +5713,7 @@ Let every soul from sin awake,
 Each in his heart sweet music make, 
 And sing with us for Jesus sake, "God is love."
 
-Ohl tell to earth's remotest bound, 
+Oh! tell to earth's remotest bound, 
 In Christ we have redemption found: 
 His blood has washed our sins away, 
 His Spirit turned our night to day;
@@ -6633,7 +6633,7 @@ P.M.
 'Tis time to be prepared for that great day.
 
 c
-Oh, turnn poor sinner, and escape eternal fire,
+Oh, turn poor sinner, and escape eternal fire,
 Or you must stand your trial on that great day.
 
 You'll see the Judge descending,
@@ -6816,10 +6816,10 @@ Tune - Jesus, I will trust- S.S.468.
 JESUS, I will trust Thee, trust Thee with my soul,
 Guilty, lost; and helpless; Thou canst make me whole.
 There is none in heaven or on earth like Thee;
-Thou bast died for sinners -- therefore Lord for me.
+Thou hast died for sinners -- therefore Lord for me.
 
 c
-Jesus I will trust Thee, trust Thee with my soil],
+Jesus I will trust Thee, trust Thee with my soul,
 Guilty, lost, and helpless; Thou canst make me whole.
 
 Jesus, I may trust Thee, name of matchless worth,
@@ -6835,7 +6835,7 @@ None too vile and loathsome for a Saviour's grace.
 Jesus, I can trust Thee, trust Thy written Word,
 Though Thy voice of pity I have never heard:
 When Thy Spirit teacheth, to my taste how sweet 
-Only may I hearken sitting a- Thy feet.
+Only may I hearken sitting at Thy feet.
 
 Jesus, I do trust Thee, trust without a doubt:
 "Whosoever cometh Thou wilt not cast out;"
@@ -8605,7 +8605,7 @@ When Jesus receives "His own."
 While hosts cry Hosanna, from Heaven descending,
 With glorified saints and the angels attending,
 With grace on His brow, like a halo of glory,
-WilI Jesus receive "His own."
+Will Jesus receive "His own."
 
 Oh, joy! oh, delight! should we go without dying!
 No sickness, no sadness, no dread, and no crying:
@@ -9187,7 +9187,7 @@ And warnings with accents of mercy doth blend;
 Give ear to His voice, lest in judgment He meet thee
 "The harvest is passing, the summer will end."
 
-How oft ofthy danger and guilt He hath told thee,
+How oft of thy danger and guilt He hath told thee,
 How oft still the message of mercy doth send!
 Haste, haste, while He waits in His arms to enfold thee
 "The harvest is passing, the summer will end."
@@ -10017,7 +10017,7 @@ Proved stronger than the grave;
 The very spear that pierced Thy side
 Drew forth the blood to save.
 
-Faithful amidst unfaithfullness,
+Faithful amidst unfaithfulness,
 Midst darkness only light,
 Thou didst Thy Father's name confess, 
 And in His will delight.
@@ -10904,7 +10904,7 @@ Precious is my guerdon, Christ the Risen One.
 
 c
   Jesus, Lord Jesus! Thou art all-in-all to me!
-  Jesus. Lord Jesus! I would live to Thee!
+  Jesus, Lord Jesus! I would live to Thee!
 
 There in glory we shall gather every one;
 Loud in the glory raise the joyful song;
@@ -11178,7 +11178,7 @@ Tune - Hampton. B.H.B.91.
 S.M.
 
 WHAT, SINNER, canst thou do?
-  Where, sinner, cam<t thou fly?
+  Where, sinner, canst thou fly?
 Eternal wrath hangs o'er thy head,
   And judgement lingers nigh.
 
@@ -11746,7 +11746,7 @@ His righteousness, His wondrous grace.
 
 God could not pass the sinner by,
 His sins demand that he must die;
-But in thecross of Christ we see 
+But in the cross of Christ we see 
 How God can save us righteously.
 
 The sin is on the Saviour laid,
@@ -14201,11 +14201,6 @@ Exalt the Lamb of God,
 Redemption by His blood
  Through all the lands proclaim.
 
-Exalt the Lamb of God,
- The sin-atoning Lamb;
-Redemption by His blood
- Through all the lands proclaim.
-
 Ye who have sold for nought
  Your heritage above,
 Shall have it back unbought,
@@ -14832,7 +14827,7 @@ Him eye to eye we soon shall see;
 Oh! what a glorious company,
   When saints and angels join!
 
-Ohl what a joyful meeting there!
+Oh! what a joyful meeting there!
   In robes of white arrayed,
 We'll all unite in praising Him
   Whose glories never fade.
@@ -15498,9 +15493,9 @@ Accepted in Christ, who has stood in our place,
 We shall show in the glory God's riches of grace.
 
 c
-  Hallelujah! come In glory! 
+  Hallelujah! come in glory! 
    Hallelujah! Amen!
-  Hallelujah! come In glory! come quickly again.
+  Hallelujah! come in glory! come quickly again.
 
 We work for Him now, till - His body complete -
 The Bride and the Bridegroom in glory shall meet.
@@ -16441,7 +16436,7 @@ THERE'S A WONDERFUL story I've heard long ago,
  'Tis called the sweet story of old, 
 I hear it so often wherever I go-
   That same old story is told;
-And I've thought it was stange that so often they'd tell
+And I've thought it was strange that so often they'd tell
   That story as if it were new,
 But I've found out the reason they love it so well:
   That old, old story is true.
@@ -16772,7 +16767,7 @@ Keep us, O our gracious Saviour!
   Still relying
 On our Father's changeless love.
 
-Saviour! come,we Iong to see Thee, long
+Saviour! come, we long to see Thee, long
  Long to dwell with Thee above,
 And to know, in full communion,
  All the sweetness of Thy love.
@@ -16830,13 +16825,13 @@ All Thy people are forgiven,
 Opened is the gate of heaven:
   Peace is made twixt man and God.
 
-Jesus hail! enthronedin glory,
+Jesus hail! enthroned in glory,
   Where for us Thou dost abide!
 All the heavenly hosts adore Thee,
   Seated at the Father's side
 There, for sinners, Thou art pleading,
   There Thou dost our place prepare,
-Ever for us interceeding,
+Ever for us interceding,
 'Till in glory we appear.
 
 
@@ -16847,7 +16842,7 @@ Tune - Jesus of Nazareth.  R.S.256.
 WHAT WILL YOU DO in that great day 
 When heaven and earth shall pass away, 
 When all the pomp and glory here, 
-Like morning dew shall disapear - 
+Like morning dew shall disappear - 
 And you, from out your lonely tomb, 
 Shall stand in judgement's awful doom?
 
@@ -17965,7 +17960,7 @@ Wondrous the love which brought Him to die,
 Oh, what a Saviour! Jesus who came 
 Down to the cross, despising the shame; 
 Now in the glory, still He's the same;
-   Oh, Mw He loves to save!
+   Oh, how He loves to save!
 
 Oh, what a Saviour! great was the load
 Laid upon Jesus, blest Son of God; 
@@ -18123,7 +18118,7 @@ Tune — Christ receiveth sinful men.  S.S.390.
 7's
 
 BLESSED Saviour! Son of God, 
-Thou bast borne sin's heavy load, 
+Thou hast borne sin's heavy load, 
 That my ruined soul might be 
 Cleansed, redeemed, and won for Thee.
 
@@ -20436,7 +20431,7 @@ When He arose who once had died,
   He'll come again
   And prove "the hope" not vain;
 For saints shall meet Him in the air,
-His heart, His home, His throne toshare,
+His heart, His home, His throne to share,
   O wondrous love!
 
 
@@ -20733,7 +20728,7 @@ Our souls on Thy bosom are shielded from harm.
 
 We see Thee, Lord Jesus, with great glory crowned,
 And waiting Thy coming, in peace would e found;
-The visions of giory have turned all to dross -
+The visions of glory have turned all to dross -
 For Thee, give us grace to count all things but loss.
 
 
@@ -23057,7 +23052,7 @@ Tune - Navarre B.H.B.92
 HERE, O our Lord, we see Thee face to face;
   Here would we touch and handle things unseen;
 Here grasp with firmer hand the eternal grace,
-  And all ourweariness upon Thee lean.
+  And all our weariness upon Thee lean.
 
 Here would we feed upon the bread of God,
   Here drink with Thee the royal wine of Heaven.

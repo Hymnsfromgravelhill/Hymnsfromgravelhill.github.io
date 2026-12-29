@@ -13415,7 +13415,7 @@ And now I am no longer the same.
 c
 He touched me, Oh He touched me,
 And oh the joy that floods my soul!
-Something happened and now I know,
+Something happened and now I know
 He touched me and made me whole.
 
 Since I met this blessed Savior,
@@ -14630,11 +14630,7 @@ Everybody Ought to Know
 Copyright © 1940 New Spring Publishing Inc. (ASCAP) (adm. at CapitolCMGPublishing.com) All rights reserved. Used by permission.<br>International Copyright Secured.
 
 
-Everybody ought to know,
-Everybody ought to know,
-Everybody ought to know
-Who Jesus is.
-
+c
 Everybody ought to know,
 Everybody ought to know,
 Everybody ought to know
@@ -14644,6 +14640,12 @@ He’s the Lily of the Valley,
 He’s the Bright and Morning Star,
 He’s the fairest of ten thousand,
 Everybody ought to know.
+
+c
+Everybody ought to know,
+Everybody ought to know,
+Everybody ought to know
+Who Jesus is.
 
 
 544
@@ -15282,7 +15284,7 @@ repeat the sounding joy.
 
 He rules the earth with truth and grace, 
 and makes the nations prove
-the glories of His righteousnes
+the glories of His righteousness
 and wonders of His love.
 
 

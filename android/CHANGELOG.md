@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.0.14
+- Hymn corrections across the books: choruses that change through a hymn (for example Gospel Hymn Book #85, "Die as I am" / "Left as I am" / "Come as I am") are now kept as choruses in the Bible app hymn books instead of being shown as extra verses.
+- Fixed spelling and scanning mistakes in many hymns (e.g. "time of storm", "white as snow", "Thou hast", "Trim your lamps").
+- Removed repeated verses and stray marks; tidied the broken line breaks and choruses in Songs of Praise and Thanksgiving #333 to #339.
+
+## 0.0.13
+- Hymn page buttons in two centred rows: Back, Favorite, Copy and Share on top; previous hymn, smaller text, larger text and next hymn below.
+
 ## 0.0.12
 - Settings: a sample of hymn words under the lyrics text size slider shows the size as you move it.
 - Book shelf: a divider with the language name (English, Español, தமிழ்) above each group of books.

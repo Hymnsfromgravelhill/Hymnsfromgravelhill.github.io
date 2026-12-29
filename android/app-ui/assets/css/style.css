@@ -52,7 +52,9 @@ select,.search-wrap input{background:var(--surface);color:var(--text);border:1px
 .about{margin-top:1.5rem;color:var(--muted);font-size:.9rem}
 .about p{white-space:pre-line}
 
-.detail-nav{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin-bottom:1rem}
+.detail-nav{display:flex;flex-direction:column;align-items:center;gap:.4rem;margin-bottom:1rem}
+.detail-nav .nav-row{display:flex;justify-content:center;align-items:center;gap:.4rem;flex-wrap:wrap}
+.detail-nav .nav-row button{min-width:3.2rem}
 .detail-nav button{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:.45rem .8rem;min-height:2.5rem;cursor:pointer}
 .detail-nav button:disabled{opacity:.4;cursor:default}
 .spacer{flex:1}

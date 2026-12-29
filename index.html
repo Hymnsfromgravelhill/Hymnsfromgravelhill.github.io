@@ -62,12 +62,20 @@
     </section>
 
     <section class="content hidden" id="detailView" aria-label="Hymn detail">
-      <nav class="detail-nav">
-        <button id="backBtn">← Back</button>
-        <div class="spacer"></div>
-        <button id="copyBtn" title="Copy hymn">Copy</button>
-        <button id="printBtn" title="Print hymn">Print</button>
-        <button id="favBtnDetail" title="Favorite">★</button>
+      <nav class="detail-nav" aria-label="Hymn actions">
+        <div class="nav-row">
+          <button id="backBtn" type="button">← Back</button>
+          <button id="favBtnDetail" type="button" aria-pressed="false" aria-label="Favorite" title="Favorite">☆</button>
+          <button id="copyBtn" type="button" title="Copy hymn">Copy</button>
+          <button id="shareBtn" type="button" title="Share hymn" class="hidden">Share</button>
+          <button id="printBtn" type="button" title="Print hymn">Print</button>
+        </div>
+        <div class="nav-row">
+          <button id="prevBtn" type="button" aria-label="Previous hymn" title="Previous hymn">‹</button>
+          <button id="smallerBtn" type="button" aria-label="Smaller text" title="Smaller text">A−</button>
+          <button id="biggerBtn" type="button" aria-label="Larger text" title="Larger text">A+</button>
+          <button id="nextBtn" type="button" aria-label="Next hymn" title="Next hymn">›</button>
+        </div>
       </nav>
 
       <article id="hymnArticle">

@@ -134,15 +134,17 @@ a:visited{color:var(--link);} /* prevent odd visited colors */
 .hymn-title, .hymn-title:visited{color:var(--link);} /* ensure consistent */
 
 /* Detail */
-.detail-nav{display:flex;gap:.5rem;align-items:center;padding:.5rem;border-bottom:1px solid var(--border)}
-.detail-nav .spacer{flex:1}
+.detail-nav{display:flex;flex-direction:column;align-items:center;gap:.4rem;padding:.5rem;border-bottom:1px solid var(--border)}
+.detail-nav .nav-row{display:flex;justify-content:center;align-items:center;gap:.5rem;flex-wrap:wrap}
+.detail-nav .nav-row button{min-width:3rem}
+.detail-nav button:disabled{opacity:.4;cursor:default}
 .detail-nav button{
   background:var(--card);color:var(--fg);border:1px solid var(--border);
   padding:.35rem .6rem;border-radius:.5rem;cursor:pointer
 }
 #favBtnDetail[aria-pressed="true"]{background:var(--accent);color:#000;border-color:var(--accent)}
 
-.lyrics{line-height:1.85;font-size:1.05rem}
+.lyrics{line-height:1.85;font-size:calc(1.05rem * var(--lyric-scale, 1))}
 .lyrics .stanza{margin:0 0 1rem 0}
 
 /* Match original hymnal formatting cues */

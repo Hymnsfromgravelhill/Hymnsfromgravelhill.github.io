@@ -35,7 +35,8 @@ html[data-mode="app"] #hymnTitle{font-size:1.8rem;text-align:center;margin-top:.
 html[data-mode="app"] .hymn-book,html[data-mode="app"] .meta-line{text-align:center}
 html[data-mode="app"] .lyrics{text-align:left;max-width:30rem;margin-left:auto;margin-right:auto}
 html[data-mode="app"] .stanza.chorus{border:0;background:var(--accent-soft);border-radius:16px;padding:.8rem 1rem;margin-left:0}
-html[data-mode="app"] .detail-nav{position:sticky;top:0;background:var(--bg);padding:.4rem .25rem;z-index:5;overflow-x:auto;flex-wrap:nowrap}
+html[data-mode="app"] .detail-nav{position:sticky;top:0;background:var(--bg);padding:.4rem .25rem;z-index:5}
+html[data-mode="app"] .detail-nav .nav-row{flex-wrap:nowrap}
 html[data-mode="app"] .detail-nav button{border-radius:999px;white-space:nowrap}
 
 .tabbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;background:var(--surface);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
